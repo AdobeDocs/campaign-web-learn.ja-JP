@@ -38,6 +38,6 @@ ht-degree: 100%
 
 式エディターを使用し、メッセージをパーソナライズしたり、条件付きコンテンツを追加したりして、メッセージコンテンツを動的にする方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3425795/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3505238/?captions=jpn&learn=on&enablevpops)
 
 [コンテンツを動的にする方法](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/content/dynamic-content/gs-personalization)について詳しくは、製品ドキュメントを参照してください。
